@@ -20,3 +20,13 @@ Due to the fact that only opponent history is used in determining optimal play, 
 Also, the fact that the opponents history consists of only 10 most recent plays, It gives a hard contraint that reduces the accuracy of predictions especially against opponents with random and transition strategies. It also makes higher-order modeling or long-term persistence yield diminishing returns relative to design complexity.
 
 One key area lacking in this implementation is the fact that this bot does not currently evaluate the effectiveness of its predictions over time, nor does it dynamically adjust strategy weights. This could make it vulnerable to opponents that exploit predictable counter-strategies.
+
+## Getting Started
+To start running the bot to get predictions, simply run the executable:
+```
+# Empty history
+echo '{"opponent":"test","history":[]}' | ./bot
+
+# With history
+echo '{"opponent":"test","history":["rock","rock","rock"]}' | ./bot
+```
